@@ -14,7 +14,7 @@ My focus is not just on defining what should change, but making sure it actually
 
 <p>
   <a href="https://joeydevries.nl">WEBSITE</a> ·
-  <a href="https://joeydevries.nl/blog/">ARTICLES & INSIGHTS</a> ·
+  <a href="https://www.linkedin.com/in/joeydevries68">LINKEDIN</a> ·
   <a href="https://joeydevries.nl/#contact">GET IN TOUCH</a>
 </p>
 
